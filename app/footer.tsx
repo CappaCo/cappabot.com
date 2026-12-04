@@ -1,6 +1,6 @@
 export default function Footer() {
     return (
-        <footer className="border-t-1 border-neutral-600">
+        <footer className="border-t-2 border-neutral-600 text-center">
             <div className="flex justify-evenly p-16 pb-4">
                 <div>
                     <FooterHeader>Things</FooterHeader>
@@ -38,7 +38,7 @@ export default function Footer() {
                 </div>
             </div>
             <div className="p-8">
-                copyright 'n stuff
+                &copy; 2026 CappaBot
             </div>
         </footer>
     );
@@ -46,7 +46,7 @@ export default function Footer() {
 
 function FooterHeader({ children }: { children: React.ReactNode }) {
     return (
-        <h3 className="font-bold text-xl/6 border-b border-neutral-600 w-full px-1 pt-1">
+        <h3 className="font-bold text-xl">
             {children}
         </h3>
     );

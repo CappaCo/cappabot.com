@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Google_Sans_Flex } from "next/font/google";
+//import { Inter } from "next/font/google";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -7,7 +8,7 @@ export const metadata: Metadata = {
     description: "The official CappaBot website",
 };
 
-const inter = Inter({});
+const defaultFont = Google_Sans_Flex({});
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
     return (
@@ -15,7 +16,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             lang="en"
             className="h-full dark:bg-black dark:text-white"
         >
-            <body className={`${inter.className} min-h-full`}>
+            <body className={`${defaultFont.className} min-h-full`}>
                 {children}
             </body>
         </html>
