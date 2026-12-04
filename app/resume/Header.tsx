@@ -6,7 +6,7 @@ export function Header(
     return (
         <header id="title-section">
             <h1>Casper Howse</h1>
-            <em style={{fontSize: "1.2em"}}>{description}</em>
+            <em style={{ fontSize: "1.2em" }}>{description}</em>
         </header>
     );
 }

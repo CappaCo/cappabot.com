@@ -8,8 +8,7 @@ export function Projects() {
                     independently designed a learning tool and worked closely
                     with the teacher through regular feedback and iterative
                     improvements. The tool was refined based on classroom use
-                    and is still used to support maths lessons at my high
-                    school
+                    and is still used to support maths lessons at my high school
                 </li>
                 <li>
                     My love for programming started in primary school and I
