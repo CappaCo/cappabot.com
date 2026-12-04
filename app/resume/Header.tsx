@@ -1,4 +1,4 @@
-export default function Header(
+export function Header(
     { description = "Reliable Team Member with Attention to Detail" }: {
         description?: string;
     },

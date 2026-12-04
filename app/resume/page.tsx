@@ -1,12 +1,12 @@
 import { Metadata } from "next";
-import Contact from "./contact";
-import Header from "./header";
-import { Profile } from "./profile.tsx";
-import { Projects } from "./projects.tsx";
+import { Contact } from "./Contact";
+import { Header } from "./Header";
+import { Profile } from "./Profile";
+import { Projects } from "./Projects";
 
 export const metadata: Metadata = {
-    title: "Casper Howse - Resume"
-}
+    title: "Casper Howse - Resume",
+};
 
 export default function Page() {
     return (

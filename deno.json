@@ -8,5 +8,14 @@
                 "no-sloppy-imports"
             ]
         }
+    },
+    "exclude": [
+        ".legacy",
+        ".next",
+        "node_modules"
+    ],
+    "tasks": {
+        "check": "deno check && deno fmt --check && deno lint",
+        "fmt": "deno fmt"
     }
 }

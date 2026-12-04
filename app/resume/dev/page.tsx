@@ -1,5 +1,5 @@
-import Contact from "../contact";
-import Header from "../header";
+import { Contact } from "../Contact";
+import { Header } from "../Header";
 
 export default function Page() {
     return (

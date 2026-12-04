@@ -1,8 +1,8 @@
 import { Google_Sans_Flex } from "next/font/google";
 
-import Nav from "./nav.tsx";
-import { Footer } from "./Footer.tsx";
-import { HeroBackground } from "./HeroBackground.tsx";
+import { Nav } from "./Nav";
+import { Footer } from "./Footer";
+import { HeroBackground } from "./HeroBackground";
 
 const titleFont = Google_Sans_Flex({ weight: "500" });
 
