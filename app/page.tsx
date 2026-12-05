@@ -4,7 +4,7 @@ import { Nav } from "./Nav";
 import { Footer } from "./Footer";
 import { HeroBackground } from "./HeroBackground";
 
-const titleFont = Google_Sans_Flex({ weight: "500" });
+const titleFont = Google_Sans_Flex({ subsets: ["latin"], weight: "500" });
 
 export default function Home() {
     return (

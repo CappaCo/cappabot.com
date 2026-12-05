@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     description: "The official CappaBot website",
 };
 
-const defaultFont = Google_Sans_Flex({});
+const defaultFont = Google_Sans_Flex({ subsets: ["latin"] });
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
     return (
