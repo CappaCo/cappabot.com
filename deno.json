@@ -15,7 +15,6 @@
         "node_modules"
     ],
     "tasks": {
-        "check": "deno check && deno fmt --check",
-        "fmt": "deno fmt"
+        "check": "deno check && deno fmt --check"
     }
 }
