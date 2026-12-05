@@ -1,9 +1,8 @@
 precision mediump float;
 
 uniform float uTime;
-uniform vec2 uResolution;
 
-// Hash function
+// "hash" function
 float hash(vec3 p) {
     p = fract(p * 3.14159 + vec3(0.1, 0.2, 0.4));
     p *= 2.6;
@@ -38,6 +37,7 @@ float noise3d(vec3 p) {
     return mix(nxy0, nxy1, f.z);
 }
 
+// fractal brownian motion
 float fbm(vec3 p) {
     float value = 0.0;
     float amp = 0.5;
@@ -76,7 +76,7 @@ void main() {
     n -= nbase;
     n += 0.3;
 
-    vec3 color = mix(vec3(0.0), vec3(1.0), n);
+    vec3 color = vec3(n);
 
     gl_FragColor = vec4(color, 1.0);
 }

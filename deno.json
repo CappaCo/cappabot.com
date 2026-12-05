@@ -15,8 +15,7 @@
         "node_modules"
     ],
     "imports": {
-        "@/": "./",
-        "gl-matrix": "./lib/gl-matrix"
+        "@/": "./"
     },
     "tasks": {
         "check": "deno check && deno fmt --check"

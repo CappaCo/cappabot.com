@@ -1,15 +1,8 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+
 import fsSource from "./shader.glsl";
-
-const vsSource = `
-attribute vec2 aVertexPosition;
-
-void main() {
-    gl_Position = vec4(aVertexPosition, 0.0, 1.0);
-}
-`;
 
 export function HeroBackground() {
     const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -19,7 +12,7 @@ export function HeroBackground() {
         if (!canvas) return;
 
         return setUpCanvas(canvas);
-    }, []);
+    }, [fsSource]);
 
     return (
         <canvas
@@ -37,6 +30,14 @@ function setUpCanvas(canvas: HTMLCanvasElement) {
         return;
     }
 
+    const vsSource = `
+        attribute vec2 aVertexPosition;
+
+        void main() {
+            gl_Position = vec4(aVertexPosition, 0.0, 1.0);
+        }
+    `;
+
     // Create shaders and program
     const program = initShaderProgram(gl, vsSource, fsSource);
 
@@ -48,11 +49,6 @@ function setUpCanvas(canvas: HTMLCanvasElement) {
     const timeLocation = gl.getUniformLocation(
         program,
         "uTime",
-    );
-
-    const resolutionLocation = gl.getUniformLocation(
-        program,
-        "uResolution",
     );
 
     // Fullscreen quad
@@ -106,13 +102,6 @@ function setUpCanvas(canvas: HTMLCanvasElement) {
         // Time in seconds
         gl.uniform1f(timeLocation, time * 0.001);
 
-        // Canvas resolution in physical pixels
-        gl.uniform2f(
-            resolutionLocation,
-            canvas.width,
-            canvas.height,
-        );
-
         gl.clear(gl.COLOR_BUFFER_BIT);
 
         gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
@@ -130,8 +119,10 @@ function setUpCanvas(canvas: HTMLCanvasElement) {
         const width = Math.round(rect.width * dpr);
         const height = Math.round(rect.height * dpr);
 
-        if (canvas.width !== width || canvas.height !== height) {
+        if (canvas.width !== width) {
             canvas.width = width;
+        }
+        if (canvas.height !== height) {
             canvas.height = height;
         }
 
@@ -166,7 +157,7 @@ function initShaderProgram(
 
     const program = gl.createProgram();
 
-    if (!program) {
+    if (program === null) {
         gl.deleteShader(vertexShader);
         gl.deleteShader(fragmentShader);
         throw new Error("Could not create shader program");
@@ -186,6 +177,7 @@ function initShaderProgram(
         throw new Error(error ?? "Shader linking failed");
     }
 
+    // they wait to be garbage collected anyway dw
     gl.deleteShader(vertexShader);
     gl.deleteShader(fragmentShader);
 
@@ -199,7 +191,7 @@ function loadShader(
 ) {
     const shader = gl.createShader(type);
 
-    if (!shader) throw new Error("Could not create shader");
+    if (shader === null) throw new Error("Could not create shader");
 
     gl.shaderSource(shader, source);
     gl.compileShader(shader);
