@@ -1,4 +1,4 @@
-declare module "*.glsl" {
-    const shaderSource: string;
-    export default shaderSource;
+declare module "*/shader.glsl" {
+    const fsSource: string;
+    export default fsSource;
 }
