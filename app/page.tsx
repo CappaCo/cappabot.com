@@ -1,10 +1,15 @@
-import { Google_Sans_Flex } from "next/font/google";
+import { Google_Sans } from "next/font/google";
 
 import { Nav } from "./Nav";
 import { Footer } from "./Footer";
 import { HeroBackground } from "./HeroBackground";
 
-const titleFont = Google_Sans_Flex({ subsets: ["latin"], weight: "500" });
+const titleFont = Google_Sans({
+    subsets: ["latin"],
+    weight: "500",
+    fallback: ["sans-serif"],
+    //adjustFontFallback: false,
+});
 
 export default function Home() {
     return (
