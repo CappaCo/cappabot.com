@@ -56,22 +56,17 @@ void main() {
     // Pixel coordinates (0 to resolution)
     vec2 pixel = gl_FragCoord.xy;
 
-    // Normalized coordinates (-1 to 1)
-    vec2 uv = (pixel / uResolution) * 2.0 - 1.0;
-
-    // Aspect ratio correction
-    vec2 aspectUV = uv;
-    aspectUV.x *= uResolution.x / uResolution.y;
-
     // Noise cell size in canvas pixels
     float cell_size = pow(2.0, 9.8);
 
+    float speed = 0.007;
+
     float n = fbm(vec3(
         pixel / cell_size,
-        uTime * 0.05 - 1000.0
+        uTime * speed
     ));
 
-    float bands = 3.0;
+    float bands = 8.0;
 
     n = pow(n, 2.0) * 3.0;
 
