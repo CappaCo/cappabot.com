@@ -1,6 +1,6 @@
 import { Title } from "@/app/(main)/_components/Title.tsx";
 
-// TODO: add descriptions to school projects
+// ? add icons to projects
 // TODO: add more personal projects
 
 export default function Projects() {
@@ -11,26 +11,6 @@ export default function Projects() {
             </section>
             <main className="px-4 py-8 sm:p-8 md:p-16 bg-neutral-800 m-auto">
                 <div className="max-w-200 m-auto">
-                    <h2 className={h2Style}>School projects</h2>
-                    <Project
-                        name="CappaChat"
-                        pretitle="Year 13 - "
-                        subtitle="2026 &middot; authors: Casper, Sam, Mike, Noah"
-                        link="https://chat.cappabot.com/"
-                    />
-                    <Project
-                        name="CappaShare"
-                        pretitle="Year 12 - "
-                        subtitle="2025 &middot; authors: Casper, Sam, Noah"
-                        link="https://share.cappabot.com/"
-                    />
-                    <Project
-                        name="CappaMart"
-                        pretitle="Year 11 - "
-                        subtitle="2024 &middot; authors: Casper, Sam, Luke, Noah"
-                        link="https://22231Casper.github.io/"
-                    />
-
                     <h2 className={h2Style}>Personal projects</h2>
                     <p>These are all authored soley by me</p>
                     <Project
@@ -40,19 +20,44 @@ export default function Projects() {
                         description={
                             <p>
                                 My personal website, you're looking at it right
-                                now! You can learn more about the history of it
-                                in the{" "}
+                                now!
+                                <br />
+                                You can learn more about the history of it in
+                                the{" "}
                                 <a href="/about" className={linkStyle}>about</a>
                                 {" "}
                                 page
                             </p>
                         }
                     />
-                    <Project
+                    {/* <Project
                         name="CappaOS - NixOS"
                         subtitle="2026"
                         link="https://github.com/CappaBot1/CappaOS-Nix"
                         description="It's not really an entire independant operating system, more like a collection of default configs that I can share with others"
+                    /> */}
+
+                    <h2 className={h2Style}>School projects</h2>
+                    <Project
+                        name="CappaChat"
+                        pretitle="Year 13 - "
+                        subtitle="2026 &middot; authors: Casper, Sam, Mike, Noah"
+                        link="https://chat.cappabot.com/"
+                        description="Real time chat website using Websockets and a persistent PostgreSQL database"
+                    />
+                    <Project
+                        name="CappaShare"
+                        pretitle="Year 12 - "
+                        subtitle="2025 &middot; authors: Casper, Sam, Noah"
+                        link="https://share.cappabot.com/"
+                        description="Minimalist file sharing website"
+                    />
+                    <Project
+                        name="CappaMart"
+                        pretitle="Year 11 - "
+                        subtitle="2024 &middot; authors: Casper, Sam, Luke, Noah"
+                        link="https://22231Casper.github.io/"
+                        description="Mock e-commerce website for buying digital assets"
                     />
                 </div>
             </main>
@@ -92,7 +97,7 @@ function Project(
             <a
                 href={link}
                 target="_blank"
-                className="block mt-2 brightness-80 hover:brightness-100 focus:brightness-100 transition-[filter] transition-transform hover:scale-101 focus:scale-101 active:scale-102"
+                className="block mt-2 brightness-80 hover:brightness-100 focus:brightness-100 transition-[filter,scale] duration-400 hover:scale-101 focus:scale-101 active:scale-102"
             >
                 <img
                     src={placeholderSrc}
