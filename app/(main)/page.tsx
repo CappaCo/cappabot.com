@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { HeroBackground } from "./_components/HeroBackground";
 import { Title } from "@/app/(main)/_components/Title.tsx";
 
@@ -16,15 +17,40 @@ export default function Home() {
                 </div>
             </section>
             <main className="text-center">
-                {
-                    /* <section className="bg-red-900">
-                    Carousel with images???
-                </section> */
-                }
-                <section className="py-40 bg-neutral-700">
-                    TODO: find something to put here
+                <section className="p-8 sm:p-12 md:p-20 bg-neutral-700">
+                    <div className="m-auto md:max-w-180">
+                        <h2 className="font-bold text-5xl mb-4">
+                            Hey, Welcome to cappabot.com!
+                        </h2>
+                        <p className={firstSectionPStyle}>
+                            This is my website, I hope you like it
+                        </p>
+                        <p className={firstSectionPStyle}>
+                            Maybe you're here to learn a bit{" "}
+                            <Link className={linkStyle} href="/about">
+                                about
+                            </Link>{" "}
+                            me, check out my{" "}
+                            <Link className={linkStyle} href="/projects">
+                                projects
+                            </Link>, or{" "}
+                            <Link className={linkStyle} href="/contact">
+                                contact
+                            </Link>{" "}
+                            me
+                        </p>
+                        <p className={firstSectionPStyle}>
+                            Right now, I'm working on my website (you're looking
+                            at it now), and searching for employment
+                        </p>
+                    </div>
                 </section>
             </main>
         </>
     );
 }
+
+const linkStyle =
+    "underline text-blue-200 hover:text-blue-300 active:text-blue-400";
+
+const firstSectionPStyle = "mt-1";
