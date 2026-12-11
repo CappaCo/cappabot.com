@@ -3,12 +3,11 @@ export function Footer() {
         <footer className="border-t-2 border-neutral-600 text-center">
             <div className="flex justify-evenly p-16 pb-4">
                 <div>
-                    <FooterHeader>Things</FooterHeader>
+                    <FooterHeader>Other links</FooterHeader>
                     <ul>
-                        <li>Thing 1</li>
-                        <li>Thing 2</li>
-                        <li>Thing 3</li>
-                        <li>Thing 4</li>
+                        <li>
+                            <a href="/status">Status</a>
+                        </li>
                     </ul>
                 </div>
                 <div>
