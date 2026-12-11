@@ -30,12 +30,14 @@ export default function Projects() {
                             </p>
                         }
                     />
-                    {/* <Project
+                    {
+                        /* <Project
                         name="CappaOS - NixOS"
                         subtitle="2026"
                         link="https://github.com/CappaBot1/CappaOS-Nix"
                         description="It's not really an entire independant operating system, more like a collection of default configs that I can share with others"
-                    /> */}
+                    /> */
+                    }
 
                     <h2 className={h2Style}>School projects</h2>
                     <Project
