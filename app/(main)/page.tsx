@@ -23,7 +23,7 @@ export default function Home() {
                             Hey, Welcome to cappabot.com!
                         </h2>
                         <p className={firstSectionPStyle}>
-                            This is my website, I hope you like it
+                            This is my website, I hope you like it!
                         </p>
                         <p className={firstSectionPStyle}>
                             Maybe you're here to learn a bit{" "}
