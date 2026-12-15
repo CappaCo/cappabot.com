@@ -6,7 +6,7 @@ export function Footer() {
                     <FooterHeader>Other links</FooterHeader>
                     <ul>
                         <li>
-                            <a href="/status">Status</a>
+                            <FooterLink href="/status">Status</FooterLink>
                         </li>
                     </ul>
                 </div>
@@ -48,6 +48,19 @@ function FooterHeader({ children }: { children: React.ReactNode }) {
         <h3 className="font-bold text-xl">
             {children}
         </h3>
+    );
+}
+
+function FooterLink(
+    { href, children }: { href: string; children: React.ReactNode },
+) {
+    return (
+        <a
+            href={href}
+            className="hover:underline"
+        >
+            {children}
+        </a>
     );
 }
 
