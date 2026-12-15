@@ -1,9 +1,9 @@
-export function Profile({ github = false }: { github?: boolean }) {
+export function Profile({ tech = false }: { tech?: boolean }) {
     return (
         <>
             <section id="profile">
                 <h2>Profile</h2>
-                {github
+                {tech
                     ? (
                         <a href="https://github.com/CappaBot1" target="_blank">
                             github.com/CappaBot1
@@ -18,10 +18,13 @@ export function Profile({ github = false }: { github?: boolean }) {
                     collaboratively on school projects and events. A quick
                     learner who takes pride in doing tasks well, communicating
                     respectfully and taking responsibility.
-                    <br />
-                    Seeking a local entry-level position with availability for
-                    weekend and casual work alongside future university studies
-                    at the University of Auckland.
+                </p>
+                <p>
+                    {tech
+                        ? "Seeking a junior or entry level position in a tech company"
+                        : "Seeking a local entry-level position"}{" "}
+                    with availability for weekend and casual work alongside
+                    future university studies at the University of Auckland.
                 </p>
             </section>
         </>

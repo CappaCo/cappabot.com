@@ -9,7 +9,7 @@ export default function Home() {
                 <div className="pt-[35svh] pb-[35svh] flex flex-col gap-4">
                     <Title>CappaBot</Title>
                     <p className="text-lg sm:text-xl">
-                        <em>aspiring web developer 🥀</em>
+                        <em>aspiring web developer</em>
                     </p>
                 </div>
                 <div className="absolute top-0 -z-10 w-full h-full">

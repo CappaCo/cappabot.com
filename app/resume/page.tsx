@@ -68,7 +68,6 @@ export default function Page() {
                 <Profile />
 
                 <section>
-                    <h2></h2>
                     <p>
                         Demonstrates strong academic ability and a proven
                         aptitude for technology, computing, science and

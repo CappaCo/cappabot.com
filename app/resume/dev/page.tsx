@@ -60,7 +60,7 @@ export default function Page() {
             </aside>
 
             <main id="right-section">
-                <Profile github />
+                <Profile tech />
 
                 <Work />
 

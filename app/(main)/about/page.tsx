@@ -51,7 +51,7 @@ export default function About() {
                                 className={linkStyle}
                             >
                                 projects
-                            </Link>
+                            </Link>.
                         </p>
                     </section>
                     <section>
@@ -60,14 +60,14 @@ export default function About() {
                         </h3>
                         <p className={pStyle}>
                             Right now I'm focused on developing my coding skills
-                            and looking for work
+                            and looking for work.
                         </p>
                         <p className={pStyle}>
                             I'm going to do a Conjoint Bachelor of Science and
                             Bachelor of Commerce at the University of Auckland
                             in 2027, majoring in Computer Science (for the
                             Science component) and Information Systems (for the
-                            Commerce component)
+                            Commerce component).
                         </p>
                     </section>
 
