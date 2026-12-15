@@ -37,7 +37,7 @@ export function Footer() {
                 </div>
             </div>
             <div className="p-8">
-                &copy; 2026 CappaBot
+                <span className="font-[sans-serif]">&copy;</span> 2026 CappaBot
             </div>
         </footer>
     );
