@@ -62,7 +62,7 @@ function Tile(
                 href={href}
                 rel="noopener noreferrer"
                 target="_blank"
-                className="p-2 items-center justify-center m-auto w-60 h-60 rounded-2xl flex flex-col bg-neutral-600 hover:bg-neutral-500"
+                className="p-2 items-center justify-center m-auto w-60 h-60 rounded-2xl flex flex-col bg-neutral-600 hover:bg-neutral-500 focus:bg-neutral-500 active:bg-neutral-400 transition-colors"
             >
                 <div>
                     {icon}

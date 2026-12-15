@@ -27,9 +27,13 @@ export default function Projects() {
                                 <br />
                                 You can learn more about the history of it in
                                 the{" "}
-                                <a href="/about" className={linkStyle}>about</a>
-                                {" "}
-                                page
+                                <a
+                                    href="/about#this-website"
+                                    className={linkStyle}
+                                >
+                                    about
+                                </a>{" "}
+                                page.
                             </p>
                         }
                     />
@@ -48,21 +52,21 @@ export default function Projects() {
                         pretitle="Year 13 - "
                         subtitle="2026 &middot; authors: Casper, Sam, Mike, Noah"
                         link="https://chat.cappabot.com/"
-                        description="Real time chat website using Websockets and a persistent PostgreSQL database"
+                        description="Real time messaging website using Deno Fresh, PostgreSQL, and Websockets."
                     />
                     <Project
                         name="CappaShare"
                         pretitle="Year 12 - "
                         subtitle="2025 &middot; authors: Casper, Sam, Noah"
                         link="https://share.cappabot.com/"
-                        description="Minimalist file sharing website"
+                        description="Minimalist file sharing website using MySQL and Cloudflare R2 object storage."
                     />
                     <Project
                         name="CappaMart"
                         pretitle="Year 11 - "
                         subtitle="2024 &middot; authors: Casper, Sam, Luke, Noah"
                         link="https://22231Casper.github.io/"
-                        description="Mock e-commerce website for buying digital assets"
+                        description="E-commerce website for buying fake digital assets - custom Deno HTTP server, raw HTML, CSS, JS."
                     />
                 </div>
             </main>
@@ -94,7 +98,7 @@ async function Project(
         src = (await import(importName)).default;
     } catch (error) {
         src = PlaceholderImage;
-        //console.log(error);
+
         if (
             error instanceof Error &&
             error.message === `Cannot find module '${importName}'`

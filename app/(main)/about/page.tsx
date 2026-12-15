@@ -72,7 +72,7 @@ export default function About() {
                     </section>
 
                     <section>
-                        <h3 className={hStyle}>
+                        <h3 className={hStyle} id="this-website">
                             This website
                         </h3>
                         <p className={pStyle}>
@@ -80,9 +80,9 @@ export default function About() {
                             Mum ❤️, then I used it to host a couple projects
                             online for fun. In year 12 and 13 I used subdomains
                             for the projects we made in WEB class: CappaShare
-                            and CappaChat. Initially, the tech stack was a
-                            custom http server I wrote with Deno, but in late
-                            2026 I rewrote it to use{" "}
+                            and CappaChat. Initially, the tech stack for this
+                            website was a custom http server I wrote with Deno,
+                            but in late 2026 I rewrote it to use{" "}
                             <a
                                 href="https://react.dev/"
                                 target="_blank"
@@ -106,7 +106,7 @@ export default function About() {
                                 className={linkStyle}
                             >
                                 GitHub repo
-                            </a>
+                            </a>.
                         </p>
                     </section>
                 </div>
