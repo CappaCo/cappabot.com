@@ -4,7 +4,11 @@ export function Profile({ github = false }: { github?: boolean }) {
             <section id="profile">
                 <h2>Profile</h2>
                 {github
-                    ? <a href="https://github.com/CappaBot1" target="_blank">github.com/CappaBot1</a>
+                    ? (
+                        <a href="https://github.com/CappaBot1" target="_blank">
+                            github.com/CappaBot1
+                        </a>
+                    )
                     : null}
                 <p>
                     A friendly, considerate and motivated recent school leaver
