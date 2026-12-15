@@ -24,7 +24,8 @@ export default function ResumeLayout(
                     &larr; Back to home
                 </a>
                 <span id="print-note">
-                    | note: this page prints better on chromium-based browsers
+                    {" "}| note: this page prints better on chromium-based
+                    browsers
                 </span>
             </div>
             {children}

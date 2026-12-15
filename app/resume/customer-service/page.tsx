@@ -5,7 +5,7 @@ import { Profile } from "../Profile";
 import { Projects } from "../Projects";
 
 export const metadata: Metadata = {
-    title: "Casper Howse - Customer Service Resume",
+    title: "Casper Howse - Resume Customer Service",
 };
 
 export default function Page() {
@@ -67,7 +67,7 @@ export default function Page() {
             <main id="right-section">
                 <Profile />
 
-                <section style={{ textAlign: "justify" }}>
+                <section>
                     <h2></h2>
                     <p>
                         Demonstrates strong academic ability and a proven
