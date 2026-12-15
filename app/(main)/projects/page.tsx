@@ -1,4 +1,6 @@
-import { Title } from "@/app/(main)/_components/Title.tsx";
+import Image from "next/image";
+
+import { Title } from "@/app/(main)/_components/Title";
 
 // ? add icons to projects
 // TODO: add more personal projects

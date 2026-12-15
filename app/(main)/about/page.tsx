@@ -1,4 +1,4 @@
-import { Title } from "@/app/(main)/_components/Title.tsx";
+import { Title } from "@/app/(main)/_components/Title";
 import { Cormorant_Garamond } from "next/font/google";
 import Link from "next/link";
 

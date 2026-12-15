@@ -1,5 +1,5 @@
-import { ClientComponentTest } from "@/app/(main)/status/ClientComponentTest.tsx";
-import { ApiTest } from "@/app/(main)/status/ApiTest.tsx";
+import { ClientComponentTest } from "@/app/(main)/status/ClientComponentTest";
+import { ApiTest } from "@/app/(main)/status/ApiTest";
 
 export default function Status() {
     return (

@@ -1,5 +1,5 @@
-import { Title } from "@/app/(main)/_components/Title.tsx";
-import * as Icons from "@/app/(main)/contact/Icons.tsx";
+import { Title } from "@/app/(main)/_components/Title";
+import * as Icons from "@/app/(main)/contact/Icons";
 
 // Vectors and icons by <a href="https://www.svgrepo.com" target="_blank">SVG Repo</a>
 
