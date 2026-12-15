@@ -1,49 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with
-[`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<p align="center">
+  <img src="public/images/projects/cappabot.com.webp"/>
+  <img alt="Technologies" src="https://skillicons.dev/icons?i=next,react,tailwind,deno,ts,cloudflare" />
+</p>
 
-## Getting Started
+<h1 align="center"><a href="https://cappabot.com/">cappabot.com</a></h1>
 
-First, run the development server:
+This is my personal website! Mainly a place where I can show off projects and
+where you can learn a bit about me\
+I made it using [Next.js](https://nextjs.org/), [React](https://react.dev/), and
+[Tailwind](https://tailwindcss.com/). I developed it on
+[Linux Mint](https://www.linuxmint.com/) using
+[VSCodium](https://vscodium.com/), and it's hosted with
+[railway.com](https://railway.com), with [Deno](https://deno.com/) as the
+server-side runtime.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Usage
+
+Make sure you have deno installed first, then install dependencies using:
+
+```sh
+deno install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the
-result.
+After that, you can run the development environment with:
 
-You can start editing the page by modifying `app/page.tsx`. The page
-auto-updates as you edit the file.
+```sh
+deno task dev
+```
 
-This project uses
-[`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts)
-to automatically optimize and load [Geist](https://vercel.com/font), a new font
-family for Vercel.
+If you want to build and host my website (why would you want to do that?) then
+you can run:
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js
-  features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out
-[the Next.js GitHub repository](https://github.com/vercel/next.js) - your
-feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the
-[Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme)
-from the creators of Next.js.
-
-Check out our
-[Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying)
-for more details.
+```sh
+deno task build && deno task start
+```
