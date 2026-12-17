@@ -2,6 +2,7 @@ import Image from "next/image";
 
 import { Title } from "@/app/(main)/_components/Title";
 import PlaceholderImage from "@/public/images/placeholders/1280x720.png";
+import { linkStyle } from "@/app/(main)/styles.tsx";
 
 // ? add icons to projects
 // TODO: add more personal projects
@@ -9,10 +10,10 @@ import PlaceholderImage from "@/public/images/placeholders/1280x720.png";
 export default function Projects() {
     return (
         <>
-            <section className="text-center p-10 pt-30 border-b-2 border-neutral-600">
+            <section className="text-center p-10 pt-30 border-b-2 border-neutral-400 dark:border-neutral-600">
                 <Title>Projects</Title>
             </section>
-            <main className="px-4 py-8 sm:p-8 md:p-16 bg-neutral-800 m-auto">
+            <main className="px-4 py-8 sm:p-8 md:p-16 bg-neutral-200 dark:bg-neutral-800 m-auto">
                 <div className="max-w-200 m-auto">
                     <h2 className={h2Style}>Personal projects</h2>
                     <p>These are made soley by me</p>
@@ -77,9 +78,8 @@ export default function Projects() {
 const h2Style = "text-4xl mt-8 first:mt-0";
 const h3Style = "text-3xl mt-6";
 const sectionStyle = "px-4";
-const aStyle = "underline hover:text-neutral-300 active:text-neutral-400";
-const linkStyle =
-    "underline text-blue-200 hover:text-blue-300 active:text-blue-400";
+const aStyle =
+    "underline hover:text-neutral-700 dark:hover:text-neutral-400 active:text-neutral-500 dark:active:text-neutral-400";
 
 async function Project(
     { name, pretitle, subtitle, link, description }: {
