@@ -1,6 +1,8 @@
+import { borderColor } from "@/app/(main)/styles";
+
 export function Footer() {
     return (
-        <footer className="border-t-2 border-neutral-400 dark:border-neutral-600 text-center">
+        <footer className={`border-t-2 ${borderColor} text-center`}>
             <div className="flex justify-evenly p-16 pb-4">
                 <div>
                     <FooterHeader>Other links</FooterHeader>

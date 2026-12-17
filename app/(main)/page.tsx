@@ -1,7 +1,11 @@
 import Link from "next/link";
 import { HeroBackground } from "./_components/HeroBackground";
 import { Title } from "@/app/(main)/_components/Title";
+<<<<<<< HEAD
 import { linkStyle } from "@/app/(main)/styles.tsx";
+=======
+import { linkStyle } from "@/app/(main)/styles";
+>>>>>>> dev
 
 export default function Home() {
     return (
