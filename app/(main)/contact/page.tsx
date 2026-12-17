@@ -1,12 +1,15 @@
 import { Title } from "@/app/(main)/_components/Title";
 import * as Icons from "@/app/(main)/contact/Icons";
+import { borderColor } from "@/app/(main)/styles";
 
 // Vectors and icons by <a href="https://www.svgrepo.com" target="_blank">SVG Repo</a>
 
 export default function Contact() {
     return (
         <>
-            <section className="text-center p-10 pt-30 border-b-2 border-neutral-400 dark:border-neutral-600">
+            <section
+                className={`text-center p-10 pt-30 border-b-2 ${borderColor}`}
+            >
                 <Title>Contact</Title>
             </section>
             <section className="p-4 bg-neutral-200 dark:bg-neutral-800 text-center">

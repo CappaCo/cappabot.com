@@ -1,7 +1,7 @@
 import { Title } from "@/app/(main)/_components/Title";
 import { Cormorant_Garamond } from "next/font/google";
 import Link from "next/link";
-import { linkStyle } from "@/app/(main)/styles.tsx";
+import { borderColor, linkStyle } from "@/app/(main)/styles";
 
 export const serifFont = Cormorant_Garamond({
     subsets: ["latin"],
@@ -12,7 +12,9 @@ export const serifFont = Cormorant_Garamond({
 export default function About() {
     return (
         <>
-            <section className="text-center p-10 pt-30 border-b-2 border-neutral-400 dark:border-neutral-600">
+            <section
+                className={`text-center p-10 pt-30 border-b-2 ${borderColor}`}
+            >
                 <Title>About</Title>
             </section>
             <main className="p-4 sm:p-8 md:p-16 bg-neutral-200 dark:bg-neutral-800 m-auto">

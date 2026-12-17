@@ -2,7 +2,7 @@ import Image from "next/image";
 
 import { Title } from "@/app/(main)/_components/Title";
 import PlaceholderImage from "@/public/images/placeholders/1280x720.png";
-import { linkStyle } from "@/app/(main)/styles.tsx";
+import { borderColor, linkStyle } from "@/app/(main)/styles";
 
 // ? add icons to projects
 // TODO: add more personal projects
@@ -10,7 +10,9 @@ import { linkStyle } from "@/app/(main)/styles.tsx";
 export default function Projects() {
     return (
         <>
-            <section className="text-center p-10 pt-30 border-b-2 border-neutral-400 dark:border-neutral-600">
+            <section
+                className={`text-center p-10 pt-30 border-b-2 ${borderColor}`}
+            >
                 <Title>Projects</Title>
             </section>
             <main className="px-4 py-8 sm:p-8 md:p-16 bg-neutral-200 dark:bg-neutral-800 m-auto">
