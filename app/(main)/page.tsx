@@ -1,11 +1,12 @@
 import Link from "next/link";
 import { HeroBackground } from "./_components/HeroBackground";
 import { Title } from "@/app/(main)/_components/Title";
+import { linkStyle } from "@/app/(main)/styles.tsx";
 
 export default function Home() {
     return (
         <>
-            <section className="relative overflow-y-hidden text-center border-b-2 border-neutral-600">
+            <section className="relative overflow-y-hidden text-center border-b-2 border-neutral-400 dark:border-neutral-600">
                 <div className="pt-[35svh] pb-[35svh] flex flex-col gap-4">
                     <Title>CappaBot</Title>
                     <p className="text-lg sm:text-xl">
@@ -17,7 +18,7 @@ export default function Home() {
                 </div>
             </section>
             <main className="text-center">
-                <section className="p-8 sm:p-12 md:p-20 bg-neutral-700">
+                <section className="p-8 sm:p-12 md:p-20 bg-neutral-200 dark:bg-neutral-700">
                     <div className="m-auto md:max-w-180">
                         <h2 className="font-bold text-5xl mb-4">
                             Hey, Welcome to cappabot.com!
@@ -49,8 +50,5 @@ export default function Home() {
         </>
     );
 }
-
-const linkStyle =
-    "underline text-blue-200 hover:text-blue-300 active:text-blue-400";
 
 const firstSectionPStyle = "mt-1";

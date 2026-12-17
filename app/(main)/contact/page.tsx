@@ -6,16 +6,16 @@ import * as Icons from "@/app/(main)/contact/Icons";
 export default function Contact() {
     return (
         <>
-            <section className="text-center p-10 pt-30 border-b-2 border-neutral-600">
+            <section className="text-center p-10 pt-30 border-b-2 border-neutral-400 dark:border-neutral-600">
                 <Title>Contact</Title>
             </section>
-            <section className="p-4 bg-neutral-800 text-center">
+            <section className="p-4 bg-neutral-200 dark:bg-neutral-800 text-center">
                 <p>
                     You can contact me through email or my discord account
                     @CappaBot, links below!
                 </p>
             </section>
-            <section className="py-4 sm:p-8 md:p-16 sm:pt-4 md:pt-8 bg-neutral-800">
+            <section className="py-4 sm:p-8 md:p-16 sm:pt-4 md:pt-8 bg-neutral-200 dark:bg-neutral-800">
                 <div className="m-auto w-fit grid grid-cols-2 gap-4 sm:gap-8 md:gap-12">
                     <Tile
                         icon={<Icons.Mail />}
@@ -62,7 +62,7 @@ function Tile(
                 href={href}
                 rel="noopener noreferrer"
                 target="_blank"
-                className="p-2 items-center justify-center m-auto w-60 h-60 rounded-2xl flex flex-col bg-neutral-600 hover:bg-neutral-500 focus:bg-neutral-500 active:bg-neutral-400 transition-colors"
+                className="text-black dark:text-white p-2 items-center justify-center m-auto w-60 h-60 rounded-2xl flex flex-col bg-neutral-400 dark:bg-neutral-600 hover:bg-neutral-500 focus:bg-neutral-500 active:bg-neutral-600 dark:active:bg-neutral-400 transition-colors"
             >
                 <div>
                     {icon}

@@ -1,6 +1,7 @@
 import { Title } from "@/app/(main)/_components/Title";
 import { Cormorant_Garamond } from "next/font/google";
 import Link from "next/link";
+import { linkStyle } from "@/app/(main)/styles.tsx";
 
 export const serifFont = Cormorant_Garamond({
     subsets: ["latin"],
@@ -11,17 +12,17 @@ export const serifFont = Cormorant_Garamond({
 export default function About() {
     return (
         <>
-            <section className="text-center p-10 pt-30 border-b-2 border-neutral-600">
+            <section className="text-center p-10 pt-30 border-b-2 border-neutral-400 dark:border-neutral-600">
                 <Title>About</Title>
             </section>
-            <main className="p-4 sm:p-8 md:p-16 bg-neutral-800 m-autol">
+            <main className="p-4 sm:p-8 md:p-16 bg-neutral-200 dark:bg-neutral-800 m-auto">
                 <div className="max-w-200 m-auto">
                     <h2 className="text-7xl text-left w-fit">
                         I am<br />
                         <em className={`${serifFont.className}`}>Casper H.</em>
                         <br />
                     </h2>
-                    <h3 className="text-3xl text-neutral-300 mt-4">
+                    <h3 className="text-3xl text-neutral-700 dark:text-neutral-300 mt-4">
                         (CappaBot)
                     </h3>
 
@@ -114,9 +115,6 @@ export default function About() {
         </>
     );
 }
-
-const linkStyle =
-    "underline text-blue-200 hover:text-blue-300 active:text-blue-400";
 
 const hStyle = "mt-8 text-3xl";
 const pStyle = "mt-1";
