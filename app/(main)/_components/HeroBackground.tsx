@@ -17,7 +17,7 @@ export function HeroBackground() {
     return (
         <canvas
             ref={canvasRef}
-            className="block w-full h-full"
+            className="block w-full h-full invert dark:filter-none"
         />
     );
 }
