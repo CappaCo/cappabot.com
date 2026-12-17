@@ -1,29 +1,28 @@
 import type { MetadataRoute } from "next";
 
-const base = "https://" + (process.env.RAILWAY_PUBLIC_DOMAIN ?? "cappabot.com");
+import { info } from "@/lib/info";
 
 type Entry = {
-    url: string;
+    slug: string;
     priority?: number;
 };
 type SitemapEntry = MetadataRoute.Sitemap[number];
 
 const entries: Entry[] = [
-    { url: "", priority: 1 },
-    { url: "/about" },
-    { url: "/projects" },
-    { url: "/contact" },
-    { url: "/status" },
+    { slug: "", priority: 1 },
+    { slug: "/about" },
+    { slug: "/projects" },
+    { slug: "/contact" },
+    { slug: "/status" },
 ];
 
 const generatedSitemap: MetadataRoute.Sitemap = entries.map(transform);
 
 function transform(entry: Entry): SitemapEntry {
-    const newEntry = structuredClone(entry);
-
-    newEntry.url = base + entry.url;
-
-    return newEntry;
+    return {
+        ...entry,
+        url: info.publicUrl + entry.slug,
+    };
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
