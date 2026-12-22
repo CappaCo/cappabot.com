@@ -18,7 +18,7 @@ export default function Projects() {
             <main className="px-4 py-8 sm:p-8 md:p-16 bg-neutral-200 dark:bg-neutral-800 m-auto">
                 <div className="max-w-200 m-auto">
                     <h2 className={h2Style}>Personal projects</h2>
-                    <p>These are made soley by me</p>
+                    <p>These are made solely by me</p>
                     <Project
                         name="cappabot.com"
                         subtitle="2024 - present"
