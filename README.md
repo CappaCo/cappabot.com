@@ -35,6 +35,22 @@ set [`PUBLIC_HOSTNAME`](#environment-variables) and run:
 deno task build && deno task start
 ```
 
+### Home page screenshot
+
+The home page screenshot (`public/images/projects/cappabot.com.png` and `.webp`)
+is made by a script. Download its browser once:
+
+```sh
+deno run -A npm:playwright install --only-shell chromium
+```
+
+Then, after changing the home page, build the website and retake the screenshot
+with:
+
+```sh
+deno task screenshot
+```
+
 ### Environment variables
 
 | Variable          | Required                   | Default                      |

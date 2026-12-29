@@ -16,7 +16,22 @@
     "imports": {
         "@/": "./"
     },
+    "permissions": {
+        "screenshot": {
+            "read": { "allow": true, "ignore": ["/proc"] },
+            "write": ["public/images/projects", "/tmp"],
+            "env": true,
+            "sys": true,
+            "net": ["localhost"],
+            "run": true,
+            "ffi": ["node_modules"]
+        }
+    },
     "tasks": {
-        "check": "deno check && deno fmt --check"
+        "check": "deno check && deno fmt --check",
+        "screenshot": {
+            "description": "Build the site and retake the home page screenshot",
+            "command": "deno task build && deno run -P=screenshot scripts/screenshot.ts"
+        }
     }
 }
