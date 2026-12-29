@@ -1,8 +1,8 @@
 import { Metadata } from "next";
-import { Contact } from "../Contact";
-import { Header } from "../Header";
-import { Profile } from "../Profile";
-import { Projects } from "../Projects";
+import { Contact } from "../Contact.tsx";
+import { Header } from "../Header.tsx";
+import { Profile } from "../Profile.tsx";
+import { Projects } from "../Projects.tsx";
 
 export const metadata: Metadata = {
     title: "Casper Howse - Resume Customer Service",

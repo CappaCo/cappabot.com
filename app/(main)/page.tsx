@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { HeroBackground } from "./_components/HeroBackground";
-import { Title } from "@/app/(main)/_components/Title";
-import { linkStyle } from "@/app/(main)/styles";
+import { HeroBackground } from "./_components/HeroBackground.tsx";
+import { Title } from "@/app/(main)/_components/Title.tsx";
+import { linkStyle } from "@/app/(main)/styles.tsx";
 
 export const metadata: Metadata = {
     description:

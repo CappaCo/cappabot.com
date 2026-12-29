@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 
-import { info } from "@/lib/info";
-import { Nav } from "./_components/Nav";
-import { Footer } from "./_components/Footer";
+import { info } from "@/lib/info.ts";
+import { Nav } from "./_components/Nav.tsx";
+import { Footer } from "./_components/Footer.tsx";
 
 export const metadata: Metadata = {
     metadataBase: new URL(info.publicUrl),

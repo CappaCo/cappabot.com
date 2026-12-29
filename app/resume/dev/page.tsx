@@ -1,8 +1,8 @@
 import { Metadata } from "next";
-import { Contact } from "../Contact";
-import { Header } from "../Header";
-import { Work } from "@/app/resume/Work";
-import { Profile } from "@/app/resume/Profile";
+import { Contact } from "../Contact.tsx";
+import { Header } from "../Header.tsx";
+import { Work } from "@/app/resume/Work.tsx";
+import { Profile } from "@/app/resume/Profile.tsx";
 
 export const metadata: Metadata = {
     title: "Casper Howse - Resume Tech",

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import { ClientComponentTest } from "@/app/(main)/status/ClientComponentTest";
-import { ApiTest } from "@/app/(main)/status/ApiTest";
-import { borderColor } from "@/app/(main)/styles";
+import { ClientComponentTest } from "@/app/(main)/status/ClientComponentTest.tsx";
+import { ApiTest } from "@/app/(main)/status/ApiTest.tsx";
+import { borderColor } from "@/app/(main)/styles.tsx";
 
 export const metadata: Metadata = {
     title: "Status",

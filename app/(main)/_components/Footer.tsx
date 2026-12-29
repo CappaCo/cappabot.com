@@ -1,4 +1,4 @@
-import { borderColor } from "@/app/(main)/styles";
+import { borderColor } from "@/app/(main)/styles.tsx";
 
 export function Footer() {
     return (

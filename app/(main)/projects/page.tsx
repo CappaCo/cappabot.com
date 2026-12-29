@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 
-import { Title } from "@/app/(main)/_components/Title";
+import { Title } from "@/app/(main)/_components/Title.tsx";
 import PlaceholderImage from "@/public/images/placeholders/1280x720.png";
-import { borderColor, linkStyle } from "@/app/(main)/styles";
+import { borderColor, linkStyle } from "@/app/(main)/styles.tsx";
 
 // ? add icons to projects
 // TODO: add more personal projects

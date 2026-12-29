@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import { Title } from "@/app/(main)/_components/Title";
-import * as Icons from "@/app/(main)/contact/Icons";
-import { borderColor } from "@/app/(main)/styles";
+import { Title } from "@/app/(main)/_components/Title.tsx";
+import * as Icons from "@/app/(main)/contact/Icons.tsx";
+import { borderColor } from "@/app/(main)/styles.tsx";
 
 // Vectors and icons by <a href="https://www.svgrepo.com" target="_blank">SVG Repo</a>
 

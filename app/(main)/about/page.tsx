@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { Title } from "@/app/(main)/_components/Title";
+import { Title } from "@/app/(main)/_components/Title.tsx";
 import { Cormorant_Garamond } from "next/font/google";
 import Link from "next/link";
-import { borderColor, linkStyle } from "@/app/(main)/styles";
+import { borderColor, linkStyle } from "@/app/(main)/styles.tsx";
 
 export const serifFont = Cormorant_Garamond({
     subsets: ["latin"],

@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-import { info } from "@/lib/info";
+import { info } from "@/lib/info.ts";
 
 const sitemap = info.publicUrl + "/sitemap.xml";
 
