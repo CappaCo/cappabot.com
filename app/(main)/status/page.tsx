@@ -1,6 +1,12 @@
+import type { Metadata } from "next";
 import { ClientComponentTest } from "@/app/(main)/status/ClientComponentTest";
 import { ApiTest } from "@/app/(main)/status/ApiTest";
 import { borderColor } from "@/app/(main)/styles";
+
+export const metadata: Metadata = {
+    title: "Status",
+    description: "A quick check that my website is up and running properly.",
+};
 
 export default function Status() {
     return (

@@ -1,8 +1,15 @@
+import type { Metadata } from "next";
 import { Title } from "@/app/(main)/_components/Title";
 import * as Icons from "@/app/(main)/contact/Icons";
 import { borderColor } from "@/app/(main)/styles";
 
 // Vectors and icons by <a href="https://www.svgrepo.com" target="_blank">SVG Repo</a>
+
+export const metadata: Metadata = {
+    title: "Contact",
+    description:
+        "Want to get in touch? Here's how to reach me by email or on Discord.",
+};
 
 export default function Contact() {
     return (

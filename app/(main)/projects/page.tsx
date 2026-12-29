@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 
 import { Title } from "@/app/(main)/_components/Title";
@@ -6,6 +7,12 @@ import { borderColor, linkStyle } from "@/app/(main)/styles";
 
 // ? add icons to projects
 // TODO: add more personal projects
+
+export const metadata: Metadata = {
+    title: "Projects",
+    description:
+        "Stuff I've made, from my personal website to school projects built with friends.",
+};
 
 export default function Projects() {
     return (

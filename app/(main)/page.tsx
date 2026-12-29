@@ -1,7 +1,13 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { HeroBackground } from "./_components/HeroBackground";
 import { Title } from "@/app/(main)/_components/Title";
 import { linkStyle } from "@/app/(main)/styles";
+
+export const metadata: Metadata = {
+    description:
+        "Hey, welcome to my website! Learn a bit about me, check out my projects, or get in touch.",
+};
 
 export default function Home() {
     return (

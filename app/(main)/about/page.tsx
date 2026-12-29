@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { Title } from "@/app/(main)/_components/Title";
 import { Cormorant_Garamond } from "next/font/google";
 import Link from "next/link";
@@ -8,6 +9,12 @@ export const serifFont = Cormorant_Garamond({
     style: "italic",
     weight: "500",
 });
+
+export const metadata: Metadata = {
+    title: "About",
+    description:
+        "A bit about me: who I am, what I'm doing now, and how this website came to be.",
+};
 
 export default function About() {
     return (
