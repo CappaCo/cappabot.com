@@ -29,8 +29,28 @@ deno task dev
 ```
 
 If you want to build and host my website (why would you want to do that?) then
-you can run:
+set [`PUBLIC_HOSTNAME`](#environment-variables) and run:
 
 ```sh
 deno task build && deno task start
 ```
+
+### Environment variables
+
+| Variable          | Required                   | Default                      |
+| ----------------- | -------------------------- | ---------------------------- |
+| `PUBLIC_HOSTNAME` | When building and starting | `localhost` (in development) |
+
+`PUBLIC_HOSTNAME` is the hostname the website is served from. It's used to make
+the absolute URLs in the page metadata, `robots.txt`, and `sitemap.xml`. Leave
+out the protocol and any trailing slash, since `https://` is added automatically
+in production (`http://` in development).
+
+You can set it in your host's settings, or in a `.env.local` file:
+
+```sh
+PUBLIC_HOSTNAME=cappabot.com
+```
+
+If it isn't set in production, an error is thrown. Set it before building, as
+the URLs are generated at build time.
